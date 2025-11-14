@@ -20,8 +20,8 @@ A high-performance Android application that captures camera frames, processes th
 
 ### Web Viewer
 <div align="center">
-  <img src="docs/web-viewer-edges.jpg" width="45%" alt="Web Viewer - Edge Detection" />
-  <img src="docs/web-viewer-grayscale.jpg" width="45%" alt="Web Viewer - Grayscale" />
+  <img src="docs/web-viewer-edges.png" width="45%" alt="Web Viewer - Edge Detection" />
+  <img src="docs/web-viewer-grayscale.png" width="45%" alt="Web Viewer - Grayscale" />
 </div>
 
 *Live frame streaming from Android to web browser via WebSocket (~1 FPS)*
