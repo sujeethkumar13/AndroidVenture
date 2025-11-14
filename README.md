@@ -530,7 +530,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Your Name**
+**Sujeeth Kumar D S**
 - GitHub: [@sujeethkumar13](https://github.com/sujeethkumar13)
 - LinkedIn: [Sujeeth Kumar](https://www.linkedin.com/in/sujeeth-kumar-316835311/)
 
