@@ -531,8 +531,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- GitHub: [@sujeethkumar13](https://github.com/sujeethkumar13)
+- LinkedIn: [Sujeeth Kumar](https://www.linkedin.com/in/sujeeth-kumar-316835311/)
 
 ## 🙏 Acknowledgments
 
