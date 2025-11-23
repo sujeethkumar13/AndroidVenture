@@ -11,17 +11,16 @@ A high-performance Android application that captures camera frames, processes th
 
 ### Android App
 <div align="center">
-  <img src="docs/android-edge-detection.jpg" width="30%" alt="Edge Detection Mode" />
-  <img src="docs/android-raw-feed.jpg" width="30%" alt="Raw Camera Feed" />
-  <img src="docs/android-upload.jpg" width="30%" alt="Network Upload" />
+  <img src="docs/Android-EdgeDetection.jpg" width="40%" alt="Edge Detection Mode" />
+  <img src="docs/Android-GrayScale.jpg" width="40%" alt="Grayscale Mode" />
 </div>
 
-*Left: Edge detection (25-30 FPS) | Center: Raw camera feed | Right: Network upload active*
+*Left: Edge detection mode | Right: Grayscale mode*
 
 ### Web Viewer
 <div align="center">
-  <img src="docs/web-viewer-edges.png" width="45%" alt="Web Viewer - Edge Detection" />
-  <img src="docs/web-viewer-grayscale.png" width="45%" alt="Web Viewer - Grayscale" />
+  <img src="docs/Web-EdgeDetection.png" width="45%" alt="Web Viewer - Edge Detection" />
+  <img src="docs/Web-grayscale.png" width="45%" alt="Web Viewer - Grayscale" />
 </div>
 
 *Live frame streaming from Android to web browser via WebSocket (~1 FPS)*

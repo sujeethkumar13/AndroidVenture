@@ -12,6 +12,7 @@ const WS_PORT = 8081;
 const app = express();
 app.use(cors());
 app.use(bodyParser.json({ limit: '10mb' }));
+app.use(express.static('.')); // Serve static files from current directory
 
 let latestFrame = null;
 

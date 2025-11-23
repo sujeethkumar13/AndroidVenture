@@ -73,9 +73,9 @@ class MainActivity : AppCompatActivity() {
         btnToggle.setOnClickListener {
             isEdgeDetectionEnabled = !isEdgeDetectionEnabled
             btnToggle.text = if (isEdgeDetectionEnabled) {
-                "Show Raw Feed"
+                "Grayscale"
             } else {
-                "Show Edge Detection"
+                "Edge Detection"
             }
         }
         
@@ -83,7 +83,7 @@ class MainActivity : AppCompatActivity() {
             isUploadEnabled = !isUploadEnabled
             if (isUploadEnabled) {
                 // TODO: Replace with your PC's LAN IP (find it with 'ipconfig' on Windows)
-                val serverIp = "192.168.1.3" // Change this to your PC's IP!
+                val serverIp = "10.22.94.180" // Updated to your PC's Wi-Fi IP
                 frameUploader = FrameUploader("http://$serverIp:9000/upload")
                 btnUpload.text = "Stop Upload"
                 Toast.makeText(this, "Upload enabled to $serverIp", Toast.LENGTH_SHORT).show()

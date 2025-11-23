@@ -9,51 +9,73 @@
 
     <ImageView
         android:id="@+id/imageView"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
         android:scaleType="fitCenter"
-        app:layout_constraintBottom_toTopOf="@+id/controlsLayout"
+        android:rotation="90"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
+    <!-- HUD Stats (Top Center) -->
+    <TextView
+        android:id="@+id/tvFPS"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FPS: 0.0"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:fontFamily="monospace"
+        android:background="@drawable/bg_hud"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Controls Container (Bottom) -->
     <LinearLayout
         android:id="@+id/controlsLayout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
+        android:orientation="horizontal"
         android:padding="16dp"
-        android:background="#CC000000"
+        android:background="@drawable/bg_hud"
+        android:layout_margin="16dp"
+        android:weightSum="2"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent">
 
-        <TextView
-            android:id="@+id/tvFPS"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="FPS: 0.0"
-            android:textColor="#FFFFFF"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:layout_marginBottom="12dp" />
-
         <Button
             android:id="@+id/btnToggle"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Show Raw Feed"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="Grayscale"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
             android:textAllCaps="false"
-            android:backgroundTint="#2196F3"
-            android:layout_marginBottom="8dp" />
+            android:background="@drawable/btn_primary_bg"
+            app:backgroundTint="@null"
+            android:layout_marginEnd="8dp"
+            android:elevation="4dp" />
 
         <Button
             android:id="@+id/btnUpload"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Start Upload"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="Upload"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
             android:textAllCaps="false"
-            android:backgroundTint="#4CAF50" />
+            android:background="@drawable/btn_secondary_bg"
+            app:backgroundTint="@null"
+            android:layout_marginStart="8dp"
+            android:elevation="4dp" />
 
     </LinearLayout>
 
